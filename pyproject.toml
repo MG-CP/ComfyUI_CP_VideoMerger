@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "comfyui-cp-video-merger"
+description = "ComfyUI node: connect multiple video loaders, trim each clip, and merge into one video. RunningHUB compatible."
+version = "1.0.0"
+license = "MIT"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/YOUR_USERNAME/ComfyUI_CP_VideoMerger"
+
+[tool.comfy]
+PublisherId = ""
+DisplayName = "CP Video Merger"
+Icon = ""

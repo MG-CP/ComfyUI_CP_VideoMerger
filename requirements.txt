@@ -1,0 +1,3 @@
+# No additional Python dependencies required.
+# FFmpeg must be available in PATH (bundled with most ComfyUI installations).
+# aiohttp and torch are provided by the ComfyUI runtime.
